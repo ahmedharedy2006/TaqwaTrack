@@ -1,0 +1,56 @@
+@{
+    ViewData["Title"] = "الرئيسية";
+    var isAuthenticated = User.Identity?.IsAuthenticated ?? false;
+    var displayName = (string?)ViewData["DisplayName"] ?? User.Identity?.Name ?? "أخي الكريم";
+}
+
+<section class="home-hero">
+    <div class="hero-card">
+        @if (isAuthenticated)
+        {
+            <span class="eyebrow">مرحبًا بعودتك</span>
+            <h1 class="home-title">أهلًا بك يا @displayName</h1>
+            <p class="home-text">
+                موديول التسجيل وتسجيل الدخول أصبح جاهزًا، ويمكننا بعد ذلك استكمال بقية وحدات الموقع مثل متابعة الصلوات والأذكار ولوحة الإنجازات.
+            </p>
+            <div class="home-actions">
+                <a class="primary-button" asp-controller="Home" asp-action="Index">لوحة البداية</a>
+                <form asp-controller="Account" asp-action="Logout" method="post">
+                    <button type="submit" class="ghost-button">تسجيل الخروج</button>
+                </form>
+            </div>
+        }
+        else
+        {
+            <span class="eyebrow">موقع ديني بنمط Clean Architecture</span>
+            <h1 class="home-title">ابدأ رحلتك مع تقوى تراك</h1>
+            <p class="home-text">
+                واجهة عربية هادئة، تسجيل وتسجيل دخول فعلي، وهيكل .NET نظيف يسهّل عليك إكمال بقية المشروع لاحقًا كما تريد.
+            </p>
+            <div class="home-actions">
+                <a class="primary-button" asp-controller="Account" asp-action="Register">إنشاء حساب جديد</a>
+                <a class="nav-link-chip" asp-controller="Account" asp-action="Login">تسجيل الدخول</a>
+            </div>
+        }
+    </div>
+
+    <div class="overview-card">
+        <div class="overview-grid">
+            <article class="mini-stat">
+                <span class="mini-stat__label">الواجهة</span>
+                <strong>عربية بالكامل</strong>
+                <p>اتجاه RTL ورسائل تحقق عربية وثيم أسود وأبيض وسماوي.</p>
+            </article>
+            <article class="mini-stat">
+                <span class="mini-stat__label">الهيكل</span>
+                <strong>Clean Architecture</strong>
+                <p>تقسيم واضح إلى Web وInfrastructure وApplication وDomain.</p>
+            </article>
+            <article class="mini-stat">
+                <span class="mini-stat__label">التوثيق</span>
+                <strong>Identity + EF Core</strong>
+                <p>تسجيل مستخدم جديد، دخول، خروج، وقاعدة بيانات موصولة بـ SQL Server.</p>
+            </article>
+        </div>
+    </div>
+</section>

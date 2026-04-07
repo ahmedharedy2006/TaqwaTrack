@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="gold-fill" x1="80" y1="44" x2="388" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF7C7"/>
+      <stop offset="0.16" stop-color="#FFD969"/>
+      <stop offset="0.42" stop-color="#D58A09"/>
+      <stop offset="0.7" stop-color="#F6C248"/>
+      <stop offset="1" stop-color="#8E4A00"/>
+    </linearGradient>
+    <linearGradient id="gold-edge" x1="110" y1="56" x2="366" y2="418" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF8D9"/>
+      <stop offset="0.32" stop-color="#F4C148"/>
+      <stop offset="0.62" stop-color="#B96B04"/>
+      <stop offset="1" stop-color="#FFDC74"/>
+    </linearGradient>
+    <clipPath id="crescent-clip">
+      <path fill-rule="evenodd" d="M151 30a173 223 0 1 0 0 446a173 223 0 1 0 0-446ZM279 90a126 165 0 1 1 0 330a126 165 0 1 1 0-330Z"/>
+    </clipPath>
+    <filter id="shadow" x="18" y="14" width="466" height="484" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#5C2D00" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <path fill-rule="evenodd" d="M151 30a173 223 0 1 0 0 446a173 223 0 1 0 0-446ZM279 90a126 165 0 1 1 0 330a126 165 0 1 1 0-330Z" fill="url(#gold-fill)"/>
+    <path d="M151 45a160 208 0 1 0 0 416" stroke="url(#gold-edge)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M279 103a114 151 0 1 1 0 302" stroke="#FFF0A4" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round"/>
+
+    <g clip-path="url(#crescent-clip)" opacity="0.82">
+      <path d="M83 115c44-18 85-16 122 7c18 11 39 29 61 55" stroke="#7A3A00" stroke-opacity="0.65" stroke-width="8" stroke-linecap="round"/>
+      <path d="M89 171c53-26 104-25 152 3c20 12 41 31 61 54" stroke="#FFE08A" stroke-opacity="0.72" stroke-width="6" stroke-linecap="round"/>
+      <path d="M87 223c33-17 68-23 102-17c19 4 36 12 53 25" stroke="#9F5600" stroke-opacity="0.6" stroke-width="7" stroke-linecap="round"/>
+      <path d="M92 282c39-18 78-23 118-13c23 6 45 18 66 36" stroke="#FFE7A4" stroke-opacity="0.74" stroke-width="6" stroke-linecap="round"/>
+      <path d="M99 345c48-16 92-15 132 5c18 9 34 22 50 39" stroke="#A75D00" stroke-opacity="0.68" stroke-width="7" stroke-linecap="round"/>
+      <path d="M107 400c56-14 105-7 149 22" stroke="#FFE08A" stroke-opacity="0.78" stroke-width="6" stroke-linecap="round"/>
+
+      <path d="M148 128c17 6 28 18 31 35c2 14-4 27-18 37" stroke="#9F5600" stroke-width="7" stroke-linecap="round"/>
+      <path d="M165 132c-16 7-25 20-25 38c0 16 10 30 29 39" stroke="#FFE8AD" stroke-opacity="0.78" stroke-width="5" stroke-linecap="round"/>
+      <path d="M136 213c20 3 33 15 37 34c3 16-3 31-19 44" stroke="#9F5600" stroke-width="7" stroke-linecap="round"/>
+      <path d="M153 214c-17 7-26 22-24 42c1 17 13 31 35 41" stroke="#FFE8AD" stroke-opacity="0.75" stroke-width="5" stroke-linecap="round"/>
+      <path d="M145 323c24 4 38 18 41 39c2 17-6 33-25 47" stroke="#9F5600" stroke-width="7" stroke-linecap="round"/>
+      <path d="M164 324c-19 8-28 23-27 43c2 18 15 33 39 44" stroke="#FFE8AD" stroke-opacity="0.76" stroke-width="5" stroke-linecap="round"/>
+
+      <path d="M122 154h123" stroke="#C67B05" stroke-opacity="0.75" stroke-width="8" stroke-linecap="round"/>
+      <path d="M113 300h154" stroke="#C67B05" stroke-opacity="0.75" stroke-width="8" stroke-linecap="round"/>
+      <path d="M122 154h123" stroke="#FFF0A4" stroke-opacity="0.65" stroke-width="3" stroke-linecap="round"/>
+      <path d="M113 300h154" stroke="#FFF0A4" stroke-opacity="0.65" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

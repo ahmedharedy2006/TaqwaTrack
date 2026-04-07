@@ -1,0 +1,50 @@
+@model LoginViewModel
+@{
+    ViewData["Title"] = "تسجيل الدخول";
+}
+
+<section class="auth-page">
+    <div class="auth-stage">
+        <partial name="_AuthShowcase" />
+
+        <section class="auth-card" data-tilt-surface data-tilt-strength="6">
+            <span class="auth-badge">نور العودة</span>
+            <h1 class="auth-title">تسجيل الدخول</h1>
+            <p class="auth-subtitle">ادخل إلى حسابك لمتابعة رحلتك الإيمانية داخل الموقع.</p>
+
+            <form asp-action="Login" method="post" class="auth-form">
+                <input asp-for="ReturnUrl" type="hidden" />
+
+                <div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+
+                <div class="field-group">
+                    <label asp-for="Email"></label>
+                    <input asp-for="Email" class="auth-input" placeholder="name@example.com" autocomplete="username" />
+                    <span asp-validation-for="Email" class="field-validation"></span>
+                </div>
+
+                <div class="field-group">
+                    <label asp-for="Password"></label>
+                    <input asp-for="Password" class="auth-input" placeholder="••••••••" autocomplete="current-password" />
+                    <span asp-validation-for="Password" class="field-validation"></span>
+                </div>
+
+                <div class="checkbox-row">
+                    <input asp-for="RememberMe" class="remember-checkbox" />
+                    <label asp-for="RememberMe"></label>
+                </div>
+
+                <button type="submit" class="primary-button submit-button">دخول</button>
+            </form>
+
+            <p class="auth-switch">
+                لا تملك حسابًا؟
+                <a asp-action="Register" asp-route-returnUrl="@Model.ReturnUrl">أنشئ حسابًا جديدًا</a>
+            </p>
+        </section>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

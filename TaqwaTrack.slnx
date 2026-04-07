@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TaqwaTrack.Application/TaqwaTrack.Application.csproj" />
+    <Project Path="src/TaqwaTrack.Domain/TaqwaTrack.Domain.csproj" />
+    <Project Path="src/TaqwaTrack.Infrastructure/TaqwaTrack.Infrastructure.csproj" />
+    <Project Path="src/TaqwaTrack.Web/TaqwaTrack.Web.csproj" />
+  </Folder>
+</Solution>

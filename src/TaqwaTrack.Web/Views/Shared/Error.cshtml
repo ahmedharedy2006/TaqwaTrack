@@ -1,0 +1,17 @@
+@model ErrorViewModel
+@{
+    ViewData["Title"] = "خطأ";
+}
+
+<section class="hero-card">
+    <span class="eyebrow">حدث خطأ غير متوقع</span>
+    <h1 class="home-title">تعذر إكمال الطلب الآن</h1>
+    <p class="home-text">
+        يمكنك إعادة المحاولة بعد قليل. وإذا استمر الخطأ، راجع سجل التشغيل لمعرفة التفاصيل الفنية.
+    </p>
+
+    @if (Model.ShowRequestId)
+    {
+        <p class="home-text">رقم الطلب: <code>@Model.RequestId</code></p>
+    }
+</section>

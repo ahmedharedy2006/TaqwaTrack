@@ -1,0 +1,57 @@
+@model RegisterViewModel
+@{
+    ViewData["Title"] = "إنشاء حساب";
+}
+
+<section class="auth-page">
+    <div class="auth-stage">
+        <partial name="_AuthShowcase" />
+
+        <section class="auth-card" data-tilt-surface data-tilt-strength="6">
+            <span class="auth-badge">بداية طيبة</span>
+            <h1 class="auth-title">إنشاء حساب جديد</h1>
+            <p class="auth-subtitle">سجّل بياناتك لنجهّز لك نقطة انطلاق مناسبة لبقية وحدات الموقع.</p>
+
+            <form asp-action="Register" method="post" class="auth-form">
+                <input asp-for="ReturnUrl" type="hidden" />
+
+                <div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+
+                <div class="field-group">
+                    <label asp-for="FullName"></label>
+                    <input asp-for="FullName" class="auth-input" placeholder="اكتب اسمك الكامل" autocomplete="name" />
+                    <span asp-validation-for="FullName" class="field-validation"></span>
+                </div>
+
+                <div class="field-group">
+                    <label asp-for="Email"></label>
+                    <input asp-for="Email" class="auth-input" placeholder="name@example.com" autocomplete="username" />
+                    <span asp-validation-for="Email" class="field-validation"></span>
+                </div>
+
+                <div class="field-group">
+                    <label asp-for="Password"></label>
+                    <input asp-for="Password" class="auth-input" placeholder="6 أحرف أو أكثر" autocomplete="new-password" />
+                    <span asp-validation-for="Password" class="field-validation"></span>
+                </div>
+
+                <div class="field-group">
+                    <label asp-for="ConfirmPassword"></label>
+                    <input asp-for="ConfirmPassword" class="auth-input" placeholder="أعد كتابة كلمة المرور" autocomplete="new-password" />
+                    <span asp-validation-for="ConfirmPassword" class="field-validation"></span>
+                </div>
+
+                <button type="submit" class="primary-button submit-button">إنشاء الحساب</button>
+            </form>
+
+            <p class="auth-switch">
+                لديك حساب بالفعل؟
+                <a asp-action="Login" asp-route-returnUrl="@Model.ReturnUrl">سجّل الدخول الآن</a>
+            </p>
+        </section>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
